@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit marketing TamTam</title>
+<meta name="claude:search" content="Audit de marketing digital d'un restaurant de brunch à Agadir, préparé par un studio créatif. Il expose les forces, les problèmes constatés sur Instagram et Google, le plan de changement sur trois mois, des exemples de vidéos et de menu digital réalisés, et un devis. Mise en page sombre bleu nuit avec dégradé, logo à pastilles et accents bleu électrique et vert citron, façon dossier de proposition d'agence.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#061229;--deep:#0a1c3a;--panel:#0f2547;--line:#1f3a66;--ink:#eef3fb;--mute:#a9bbd6;--blue:#4b5cff;--lime:#c6f24a;--sky:#7fb4dc;--red:#ff7a6b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Outfit,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(30px,5vw,50px);font-weight:700}
+h2{font-size:clamp(24px,3.4vw,36px);font-weight:600;max-width:24ch}
+h3{font-size:19px;font-weight:600}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--sky)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:auto}
+.lead{color:var(--mute);font-size:18px;margin-top:10px}
+.tag{display:inline-block;font-size:14px;color:var(--lime);margin-bottom:12px;font-weight:500}
+
+/* hero */
+.hero{position:relative;background:
+ radial-gradient(60% 50% at 85% 10%,#a9c6e0aa,transparent 60%),
+ radial-gradient(50% 60% at 10% 95%,#9fbedd99,transparent 60%),
+ linear-gradient(125deg,#06142c 20%,#1d5a8f 45%,#0a1d3d 62%,#2b6ea3 80%,#06142c);
+ overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero .wrap{position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:clamp(28px,5vw,56px)}
+.brand b{font-family:Unbounded,sans-serif;font-size:26px;font-weight:700;letter-spacing:-.02em}
+.brand span{font-weight:300;font-size:20px;color:#dfe8f6}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.client{color:#dfe8f6;font-size:16px;margin-bottom:14px}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+.kpi{background:#061229b3;border:1px solid #ffffff1f;border-radius:16px;padding:14px 16px}
+.kpi b{display:block;font-family:Unbounded,sans-serif;font-size:26px;font-weight:600}
+.kpi span{color:var(--mute);font-size:14px}
+.kpi.g b{color:var(--lime)}.kpi.r b{color:var(--red)}
+.chart{background:#061229d9;border:1px solid #ffffff22;border-radius:20px;padding:22px}
+.chart h3{font-size:17px;margin-bottom:4px}
+.chart small{color:var(--mute);font-size:13px;display:block;margin-bottom:16px}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;align-items:center;margin:7px 0;font-size:14px}
+.row i{font-style:normal;color:#cfdbee}
+.bar{height:22px;border-radius:6px;background:var(--line);position:relative}
+.bar s{display:block;height:100%;border-radius:6px;background:var(--blue);text-decoration:none}
+.bar em{position:absolute;left:calc(var(--w) + 8px);top:1px;font-style:normal;font-size:13px;color:var(--ink)}
+.row.old .bar s{background:var(--sky)}
+.row.ai i::after{content:" · IA";color:var(--lime)}
+
+nav{position:sticky;top:0;z-index:5;background:#061229f2;border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+nav .scroll{display:flex;gap:6px;padding:10px max(5vw,16px);max-width:1280px;margin:auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:8px 14px;border-radius:99px;border:1px solid var(--line)}
+nav a:hover,nav a:focus-visible{border-color:var(--blue);outline:none}
+.scroll{overflow-x:auto}
+
+/* sections */
+.alt{background:var(--deep)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card p{color:var(--mute);margin:8px 0 0}
+.card .dot{width:12px;height:12px;border-radius:50%;background:var(--lime);margin-bottom:14px}
+
+.prob{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(18px,3vw,40px);padding:26px 0;border-top:1px solid var(--line)}
+.prob:first-of-type{border-top:0}
+.prob h3{font-size:clamp(19px,2.2vw,24px)}
+.prob .sev{display:inline-block;margin-top:12px;font-size:13px;padding:4px 10px;border-radius:99px;background:#ff7a6b22;color:var(--red)}
+.prob .sev.m{background:#c6f24a1f;color:var(--lime)}
+.prob dl{margin:0;display:grid;gap:12px}
+.prob dt{font-size:14px;color:var(--sky);font-weight:600}
+.prob dd{margin:2px 0 0;color:#d7e2f2}
+blockquote{margin:8px 0 0;padding:10px 14px;border-left:3px solid var(--blue);background:#4b5cff14;border-radius:0 10px 10px 0;color:#dfe8f6;font-size:15px}
+
+.ba{display:grid;gap:10px;margin-top:28px}
+.ba div{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr);gap:12px;align-items:center}
+.ba p{margin:0;padding:14px 16px;border-radius:14px;font-size:16px}
+.ba .bef{background:#ff7a6b14;border:1px solid #ff7a6b40;color:#f1d6d2}
+.ba .aft{background:#4b5cff1c;border:1px solid #4b5cff66}
+.ba b.arr{text-align:center;color:var(--lime);font-size:22px}
+.bahead{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr);gap:12px;color:var(--mute);font-size:14px}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:28px}
+.step{background:var(--panel);border-radius:18px;padding:22px;border-top:4px solid var(--blue)}
+.step:nth-child(2){border-top-color:var(--sky)}.step:nth-child(3){border-top-color:var(--lime)}
+.step small{color:var(--mute);font-size:14px}
+.step ul{margin:12px 0 0;padding-left:18px;color:#d7e2f2}
+.step li{margin:6px 0}
+
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:28px;align-items:start}
+.pack{background:linear-gradient(150deg,#1a3f78,#0f2547 60%);border:1px solid #4b5cff88;border-radius:22px;padding:26px}
+.pack .price{font-family:Unbounded,sans-serif;font-size:clamp(28px,4vw,40px);font-weight:700;margin:10px 0 2px}
+.pack .price small{font-family:Outfit,sans-serif;font-size:16px;font-weight:400;color:var(--mute)}
+.pack ul{list-style:none;padding:0;margin:16px 0 0}
+.pack li{padding:9px 0 9px 26px;border-top:1px solid #ffffff14;position:relative}
+.pack li::before{content:"";position:absolute;left:4px;top:17px;width:9px;height:9px;border-radius:50%;background:var(--lime)}
+.why{display:grid;gap:12px}
+.why .card h3{font-size:17px}
+
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:500;font-size:14px}
+td.n,th.n{text-align:right;white-space:nowrap}
+td small{display:block;color:var(--mute);font-size:14px}
+tr.tot td{border-bottom:0;font-weight:600;font-size:18px}
+tr.tot td.n{font-family:Unbounded,sans-serif;color:var(--lime)}
+.quote{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,3vw,28px);margin-top:28px}
+.qhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-bottom:12px;color:var(--mute);font-size:15px}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:20px}
+.terms div{background:#061229;border-radius:14px;padding:14px 16px;font-size:15px;color:#d7e2f2}
+.terms b{display:block;color:var(--ink);margin-bottom:2px}
+.note{color:var(--mute);font-size:14px;margin-top:14px}
+
+.kpilist{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.kpilist span{padding:10px 16px;border-radius:99px;border:1px solid var(--line);background:var(--panel);font-size:15px}
+
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:28px}
+.work{display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:190px;padding:20px;border-radius:18px;text-decoration:none;color:var(--ink);background:linear-gradient(160deg,#1d5a8f,#0f2547 70%);border:1px solid #ffffff1f;transition:border-color .2s}
+.work:hover,.work:focus-visible{border-color:var(--lime);outline:none}
+.work .play{width:46px;height:46px;border-radius:50%;background:var(--blue);display:grid;place-items:center}
+.work .play::after{content:"";border-left:13px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
+.work h3{font-size:17px}
+.work small{color:var(--mute);font-size:14px;display:block;margin-top:4px}
+.work span.go{color:var(--lime);font-size:15px}
+.mfc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;align-items:center;margin-top:20px;padding:26px;border-radius:20px;background:radial-gradient(80% 120% at 0% 0%,#c0392b55,transparent 60%),var(--panel);border:1px solid var(--line)}
+.mfc a.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:99px;background:var(--lime);color:#061229;font-weight:600;text-decoration:none}
+.mfc ul{margin:0;padding-left:18px;color:#d7e2f2}
+@media(max-width:700px){.mfc{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:#040c1d;padding:36px max(5vw,16px);color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+
+@media(max-width:820px){.hgrid,.prob,.offer{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+ .ba div,.bahead{grid-template-columns:minmax(0,1fr)}.ba b.arr{transform:rotate(90deg);line-height:1}.bahead span:nth-child(2),.bahead span:nth-child(3){display:none}
+ .kpis{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-size:13px}.stack td:empty{display:none}
+}
+@media print{nav{display:none}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero band">
+ <div class="wrap">
+  <div class="brand" aria-label="azora studio">
+   <svg width="58" height="58" viewBox="0 0 58 58" aria-hidden="true">
+    <g stroke="#ffffff66" stroke-width="1.3" fill="none"><circle cx="9" cy="17" r="7"/><circle cx="41" cy="17" r="7"/><circle cx="25" cy="49" r="7"/></g>
+    <circle cx="25" cy="17" r="7" fill="#4b5cff"/>
+    <g fill="#f4f2ee"><circle cx="9" cy="33" r="7"/><circle cx="25" cy="33" r="7"/><circle cx="41" cy="33" r="7"/><circle cx="9" cy="49" r="7"/><circle cx="41" cy="49" r="7"/></g>
+    <circle cx="53" cy="4" r="3.5" fill="#c6f24a"/>
+   </svg>
+   <b>azora</b><span>studio</span>
+  </div>
+  <div class="hgrid">
+   <div>
+    <div class="client">Audit marketing digital · TamTam Brunch &amp; Food, Agadir · Décembre 2026</div>
+    <h1>Le produit est bon. Le marketing ne le montre pas.</h1>
+    <p class="lead">TamTam a un bon lieu, une bonne cuisine et des clients satisfaits. Mais sur Instagram, presque personne ne réagit, les visuels faits par IA promettent autre chose que l'assiette, et les publicités ne ramènent pas de clients. Ce document explique pourquoi, ce que nous allons changer et ce que cela coûte.</p>
+    <div class="kpis">
+     <div class="kpi g"><b>4,5/5</b><span>sur 746 avis Google</span></div>
+     <div class="kpi"><b>12,7K</b><span>abonnés Instagram</span></div>
+     <div class="kpi r"><b>&lt; 0,6 %</b><span>des abonnés réagissent aux posts</span></div>
+     <div class="kpi r"><b>÷ 10</b><span>de likes en un an</span></div>
+    </div>
+   </div>
+   <figure class="chart" style="margin:0">
+    <h3>Likes par post Instagram</h3>
+    <small>Relevé le 18 décembre 2026, sur 12,7K abonnés</small>
+    <div id="likes"></div>
+   </figure>
+  </div>
+ </div>
+</header>
+
+<nav><div class="scroll">
+ <a href="#forces">Points forts</a><a href="#problemes">Problèmes</a><a href="#changements">Ce qu'on change</a><a href="#plan">Plan 90 jours</a><a href="#realisations">Réalisations</a><a href="#offre">Notre offre</a><a href="#devis">Devis</a>
+</div></nav>
+
+<section class="band" id="forces">
+ <div class="wrap">
+  <span class="tag">Points forts</span>
+  <h2>TamTam a déjà ce qui est le plus dur à construire</h2>
+  <div class="grid3">
+   <div class="card"><div class="dot"></div><h3>Un lieu qui plaît</h3><p>Le cadre et l'ambiance reviennent dans les avis Google et Tripadvisor : « cadre magnifique », « serveur accueillant ».</p></div>
+   <div class="card"><div class="dot"></div><h3>Une cuisine appréciée</h3><p>4,5/5 sur 746 avis. Le tiramisu, la seffa medfouna et les brunchs sont cités. Le produit tient la route.</p></div>
+   <div class="card"><div class="dot"></div><h3>De bonnes idées</h3><p>Tombola, pack match, brunch servi de 8h à 18h, offres Ramadan. Les idées existent, c'est leur mise en œuvre qui manque.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="problemes">
+ <div class="wrap">
+  <span class="tag">Problèmes constatés</span>
+  <h2>Six problèmes qui empêchent la qualité d'arriver jusqu'au client</h2>
+  <div id="probs" style="margin-top:20px"></div>
+ </div>
+</section>
+
+<section class="band" id="changements">
+ <div class="wrap">
+  <span class="tag">Ce qu'on change</span>
+  <h2>D'une vitrine de promos à une vraie marque</h2>
+  <div class="ba">
+   <div class="bahead"><span>Aujourd'hui</span><span></span><span>Avec Azora Studio</span></div>
+   <div id="ba" style="display:contents"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="plan">
+ <div class="wrap">
+  <span class="tag">Plan sur 90 jours</span>
+  <h2>Trois mois pour reconstruire, lancer, puis optimiser</h2>
+  <div class="steps" id="steps"></div>
+  <p class="note" style="margin-top:22px">Ce que nous suivrons chaque mois et présenterons en réunion :</p>
+  <div class="kpilist" id="kpil"></div>
+ </div>
+</section>
+
+<section class="band" id="realisations">
+ <div class="wrap">
+  <span class="tag">Nos réalisations</span>
+  <h2>Ce que TamTam peut attendre de nos tournages</h2>
+  <p class="lead">Des vidéos food et boissons réalisées par Zakaria Habbad, notre photographe et vidéaste. Les vidéos s'ouvrent sur Vimeo, avec le son.</p>
+  <div class="works" id="works"></div>
+  <div class="mfc">
+   <div>
+    <h3>Menu digital MFC</h3>
+    <p style="color:var(--mute);margin-top:8px">Un menu en ligne que nous avons conçu pour MFC : visuels plein écran, carte claire et bouton de commande directe. Le même type de menu peut remplacer la carte actuelle de TamTam, lié au QR code des tables et à Instagram.</p>
+    <a class="btn" href="https://mfc-menu-silk.vercel.app" target="_blank" rel="noopener">Voir le menu MFC ↗</a>
+   </div>
+   <ul>
+    <li>Carte toujours à jour, sans réimpression</li>
+    <li>Photos réelles des plats</li>
+    <li>Commande ou réservation en un clic</li>
+   </ul>
+  </div>
+  <p class="note">Autres films clients : <a href="https://www.zakariahabbad.ma/videos.html#client" target="_blank" rel="noopener">zakariahabbad.ma/videos</a></p>
+ </div>
+</section>
+
+<section class="band alt" id="offre">
+ <div class="wrap">
+  <span class="tag">Notre offre</span>
+  <h2>Le forfait Croissance, plus un démarrage complet</h2>
+  <div class="offer">
+   <div class="pack">
+    <h3>Forfait Croissance · petite entreprise</h3>
+    <div class="price">9 000 DH <small>/ mois</small></div>
+    <small style="color:var(--mute)">Payé en 2 fois : 50 % au début du mois, 50 % à la fin du mois</small>
+    <ul>
+     <li>Gestion de communauté Instagram, Facebook et TikTok</li>
+     <li>Stratégie marketing et ligne éditoriale</li>
+     <li>4 reels + 7 publications par mois</li>
+     <li>2 stories par jour</li>
+     <li>Gestion des publicités Meta et Google</li>
+     <li>Analyse et rapport de performance</li>
+     <li>Réunion de suivi chaque mois</li>
+    </ul>
+   </div>
+   <div class="why">
+    <div class="card"><h3>Pourquoi Croissance et pas Essentiel</h3><p>Le problème principal de TamTam est l'absence de stratégie et des pubs mal gérées. Le forfait Essentiel n'inclut ni l'un ni l'autre.</p></div>
+    <div class="card"><h3>Pourquoi un démarrage à part</h3><p>Pour remplacer les visuels IA, il faut de vraies photos et vidéos du lieu, des plats et de l'équipe. C'est un travail fait une fois, puis réutilisé pendant des mois.</p></div>
+    <div class="card"><h3>En option, sur devis</h3><p>Un chatbot WhatsApp et Instagram qui prend les réservations 24h/24, utile pour les soirs de match et le Ramadan, quand l'attente fait fuir les clients.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="devis">
+ <div class="wrap">
+  <span class="tag">Devis</span>
+  <h2>Investissement pour les trois premiers mois</h2>
+  <div class="quote">
+   <div class="qhead"><span>Client : TamTam Brunch &amp; Food, Hay Mohammadi, Agadir</span><span>Proposition du 18 décembre 2026 · valable 30 jours</span></div>
+   <div class="scroll">
+   <table class="stack">
+    <thead><tr><th>Prestation</th><th>Type</th><th class="n">Prix unitaire</th><th class="n">Total</th></tr></thead>
+    <tbody id="qrows"></tbody>
+   </table>
+   </div>
+   <div class="terms">
+    <div><b>Forfait mensuel</b>50 % au début de chaque mois, 50 % à la fin du mois.</div><div><b>Prestations de démarrage</b>50 % à la commande, 50 % à la livraison du travail.</div>
+    <div><b>À la signature</b><span id="start"></span></div>
+    <div><b>Budget publicitaire à part</b>Payé directement à Meta. Nous conseillons 1 500 à 3 000 DH par mois pour commencer.</div>
+    <div><b>Engagement</b>3 mois recommandés : les premiers résultats visibles arrivent après 4 à 6 semaines.</div>
+   </div>
+   <p class="note">Montants en dirhams. Les prestations ponctuelles sont estimées d'après notre grille et seront confirmées après un court brief avec l'équipe TamTam. Le forfait peut changer de niveau au début de chaque mois, sans frais.</p>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <span><b style="color:var(--ink);font-family:Unbounded,sans-serif">azora</b> studio · Agadir, Maroc</span>
+  <span>Sources : fiche Google (746 avis), compte Instagram @restaurant_tamtam_agadir, Tripadvisor. Relevés du 18 décembre 2026.</span>
+ </div>
+</footer>
+
+<script>
+{
+const likes=[
+ {l:"Filet de bœuf",d:"nov. 2025",v:498,old:1},
+ {l:"Tacos",d:"24 nov.",v:9},
+ {l:"Tombola",d:"24 nov.",v:69},
+ {l:"Pack match",d:"7 déc.",v:45},
+ {l:"Brunch 17h",d:"9 déc.",v:38,ai:1},
+ {l:"Batbout 19 DH",d:"11 déc.",v:18,ai:1},
+ {l:"Roll 50 DH",d:"15 déc.",v:37}
+];
+const max=498;
+document.getElementById('likes').innerHTML=likes.map(x=>{const w=Math.max(x.v/max*82,1.5).toFixed(1)+'%';return `<div class="row${x.old?' old':''}${x.ai?' ai':''}"><i>${x.l}</i><div class="bar" style="--w:${w}"><s style="width:${w}"></s><em>${x.v}</em></div></div>`}).join('')+'<small style="margin:14px 0 0">En bleu clair : il y a un an. « IA » : visuel marqué comme contenu IA par Instagram ou présenté comme tel.</small>';
+
+const probs=[
+ {t:"Trop de visuels faits par IA",s:"Critique",
+  c:"Plusieurs reels récents sont marqués « AI content » par Instagram, et un autre s'en vante (« Même l'IA connaît la bonne adresse »). Les fiches produits sont générées, pas photographiées.",
+  q:"« Les photos des brunchs donnaient très envie… Malheureusement, j'ai été très déçue une fois les plats servis. » Avis Google",
+  i:"Le client arrive avec une image en tête qui ne correspond pas à l'assiette. La déception finit en avis négatif, et la confiance baisse."},
+ {t:"Une seule figure publicitaire, uniquement des offres",s:"Critique",
+  c:"Les posts répètent la même formule : un produit, un prix (batbout à 19 DH, roll à 50 DH, tacos). Pas d'histoire, pas d'équipe, pas de clients, pas d'ambiance.",
+  q:"Le chef Brahim, cité par les clients sur Tripadvisor, n'apparaît nulle part.",
+  i:"Rien ne donne une raison de choisir TamTam plutôt qu'un voisin, sauf le prix. Et les promos à bas prix contredisent les avis qui trouvent le resto cher."},
+ {t:"Pas de marketing étudié",s:"Critique",
+  c:"Aucune cible définie (familles, étudiants, brunch du week-end, fans de foot), pas de calendrier, des posts publiés au hasard. Langues mélangées sans logique (français, darija, anglais).",
+  q:"Le nom du resto est mal écrit dans un post : « Tamatm » et #Tamatm.",
+  i:"Chaque post repart de zéro. Personne ne relit avant de publier, et l'image de marque reste floue : brunch, cuisine marocaine ou fast-food ?"},
+ {t:"Publicités mal gérées",s:"Critique",
+  c:"12,7K abonnés, mais 9 à 69 likes par post récent. Il y a un an, un post faisait 498 likes. Les commentaires viennent toujours des mêmes 3 ou 4 comptes, avec seulement des emojis.",
+  q:"Dernier post : 37 likes pour 12 718 abonnés, soit 0,3 %. Le meilleur post récent (tombola) atteint 0,5 %.",
+  i:"Les pubs ont visé des abonnés, pas des clients d'Agadir. L'argent dépensé n'a pas rempli la salle, et Instagram montre de moins en moins les posts."},
+ {t:"De bonnes idées mal dirigées",s:"Moyen",
+  c:"La tombola n'a fait que 69 likes : pas de règlement clair, pas de tirage public, pas de gagnants montrés. Le pack match est annoncé « à prix imbattable » sans donner le prix.",
+  q:"« Faire payer 50 DH un simple café… sous prétexte qu'il y a un match, est tout simplement inadmissible. » Avis Google, 1 étoile",
+  i:"Une bonne idée mal expliquée devient un problème : la formule match a coûté des avis à une étoile au lieu de remplir la salle."},
+ {t:"Réputation Google mal gérée",s:"Moyen",
+  c:"Les avis négatifs parlent d'attente (30 à 40 minutes), de prix et de portions. Les réponses du resto sont souvent sur la défensive, et l'une demande au client de retirer son avis.",
+  q:"« Nous serions reconnaissants que vous puissiez reconsidérer votre avis, voire le retirer. » Réponse du resto",
+  i:"Les futurs clients lisent les réponses autant que les avis. Un ton défensif fait plus de mal que l'avis lui-même."}
+];
+document.getElementById('probs').innerHTML=probs.map(p=>`<article class="prob"><div><h3>${p.t}</h3><span class="sev${p.s==='Moyen'?' m':''}">Priorité ${p.s.toLowerCase()}</span></div><dl><div><dt>Ce qu'on a constaté</dt><dd>${p.c}</dd><blockquote>${p.q}</blockquote></div><div><dt>Pourquoi ça coûte des clients</dt><dd>${p.i}</dd></div></dl></article>`).join('');
+
+const ba=[
+ ["Visuels générés par IA","Shooting réel des plats, du lieu et de l'équipe : ce qu'on voit est ce qu'on mange"],
+ ["Une seule figure, toujours une offre","4 types de contenus : coulisses et chef, clients filmés, moments forts (brunch, matchs, Ramadan), puis les offres"],
+ ["Posts au hasard, langues mélangées","Calendrier mensuel, une ligne éditoriale, français et darija selon le public visé"],
+ ["Pubs pour gagner des abonnés","Pubs ciblées sur Agadir (5 à 10 km), objectif réservations et messages, résultats suivis"],
+ ["Tombola peu visible","Tombola sur place avec ticket à la caisse, tirage en live, gagnants montrés en story"],
+ ["Pack match sans prix","Prix affichés à l'avance sur Instagram et à l'entrée : plus de mauvaise surprise"],
+ ["Réponses défensives aux avis","Réponses courtes et calmes sous 48h, sans jamais demander de retirer un avis"]
+];
+document.getElementById('ba').innerHTML=ba.map(r=>`<div><p class="bef">${r[0]}</p><b class="arr" aria-hidden="true">→</b><p class="aft">${r[1]}</p></div>`).join('');
+
+const steps=[
+ {t:"Mois 1 · Reconstruire",s:"Les fondations",l:["Atelier stratégie avec l'équipe : cibles, ton, positionnement","Shooting photo des plats et du lieu","Tournage vidéo : chef, équipe, ambiance","Nouvelle bio, stories à la une et ligne éditoriale","Arrêt des visuels IA"]},
+ {t:"Mois 2 · Lancer",s:"La nouvelle image en ligne",l:["4 reels et 7 posts réels par mois","2 stories par jour","Nouvelles pubs ciblées sur Agadir","Tombola relancée avec tirage en live","Réponses à tous les avis Google"]},
+ {t:"Mois 3 · Optimiser",s:"Garder ce qui marche",l:["Comparaison des formats et des pubs","Budget déplacé vers ce qui ramène des réservations","Préparation du Ramadan 2027","Bilan des 90 jours et suite"]}
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><h3>${s.t}</h3><small>${s.s}</small><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+document.getElementById('works').innerHTML=[
+ ["Koko Kombucha","Film de marque · 50 s","https://vimeo.com/578628063"],
+ ["Ifoulki, thé marocain","Reel vertical · 16 s","https://vimeo.com/1007062510"],
+ ["Amori, Ice Cream","Reel vertical · 33 s","https://vimeo.com/1244280199"],
+ ["Avocado Toast","Food film vertical · 17 s","https://vimeo.com/1233392845"],
+ ["Ice Coffee","Film boisson · 1 min 21","https://vimeo.com/364158970"]
+].map(w=>`<a class="work" href="${w[2]}" target="_blank" rel="noopener"><div class="play" aria-hidden="true"></div><div><h3>${w[0]}</h3><small>${w[1]}</small></div><span class="go">Regarder sur Vimeo ↗</span></a>`).join('');
+
+document.getElementById('kpil').innerHTML=["Taux d'engagement","Portée locale à Agadir","Messages et réservations reçus","Coût par réservation","Note et nombre d'avis Google","Participation à la tombola"].map(k=>`<span>${k}</span>`).join('');
+
+const rows=[
+ {p:"Forfait Croissance",d:"Gestion, contenus, stratégie, pubs, suivi",t:"Mensuel",u:9000,q:3,qs:"× 3 mois"},
+ {p:"Stratégie et repositionnement",d:"Cibles, ton, ligne éditoriale, plan d'action",t:"Ponctuel",u:4000,q:1},
+ {p:"Shooting photo",d:"Plats, lieu et équipe, retouche, formats réseaux",t:"Ponctuel",u:3000,q:1},
+ {p:"Tournage vidéo",d:"Chef, coulisses, ambiance, montage de rushs pour les reels",t:"Ponctuel",u:4000,q:1},
+ {p:"Chatbot réservations",d:"WhatsApp et Instagram, en option",t:"Option",u:null,q:0}
+];
+const f=n=>n.toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' ')+' DH';
+let tot=0,one=0;
+const body=rows.map(r=>{const t=r.u?r.u*r.q:null;if(t){tot+=t;if(r.t==='Ponctuel')one+=t}
+ return `<tr><td>${r.p}<small>${r.d}</small></td><td>${r.t}</td><td class="n">${r.u?f(r.u)+(r.qs?' '+r.qs:''):'Sur devis'}</td><td class="n">${t?f(t):'—'}</td></tr>`}).join('');
+document.getElementById('qrows').innerHTML=body+`<tr class="tot"><td>Total 3 mois</td><td></td><td></td><td class="n">${f(tot)}</td></tr>`;
+document.getElementById('start').textContent=`50 % du premier mois et 50 % des prestations de démarrage, soit ${f((one+9000)/2)}.`;
+}
+</script>
+</body>
+</html>
