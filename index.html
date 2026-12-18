@@ -253,7 +253,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
    <div class="pack">
     <h3>Forfait Croissance · petite entreprise</h3>
     <div class="price">9 000 DH <small>/ mois</small></div>
-    <small style="color:var(--mute)">Payé en 2 fois : 50 % au début du mois, 50 % à la fin du mois</small>
+    <small style="color:var(--mute)">Inclus dans le contrat d'essai de 3 mois</small>
     <ul>
      <li>Gestion de communauté Instagram, Facebook et TikTok</li>
      <li>Stratégie marketing et ligne éditoriale</li>
@@ -286,12 +286,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
    </table>
    </div>
    <div class="terms">
-    <div><b>Forfait mensuel</b>50 % au début de chaque mois, 50 % à la fin du mois.</div><div><b>Prestations de démarrage</b>50 % à la commande, 50 % à la livraison du travail.</div>
-    <div><b>À la signature</b><span id="start"></span></div>
+    <div><b>Contrat d'essai de 3 mois</b>38 000 DH pour l'ensemble : démarrage et 3 mois de gestion.</div>
+    <div><b>À la signature</b>50 % du prix total, soit 19 000 DH.</div><div><b>Fin des 3 mois</b>50 % du prix total, soit 19 000 DH.</div>
     <div><b>Budget publicitaire à part</b>Payé directement à Meta. Nous conseillons 1 500 à 3 000 DH par mois pour commencer.</div>
-    <div><b>Engagement</b>3 mois recommandés : les premiers résultats visibles arrivent après 4 à 6 semaines.</div>
+    <div><b>Pourquoi 3 mois</b>Les premiers résultats visibles arrivent après 4 à 6 semaines. À la fin de l'essai, on fait le bilan ensemble.</div>
    </div>
-   <p class="note">Montants en dirhams. Les prestations ponctuelles sont estimées d'après notre grille et seront confirmées après un court brief avec l'équipe TamTam. Le forfait peut changer de niveau au début de chaque mois, sans frais.</p>
+   <p class="note">Montants en dirhams. Les prestations ponctuelles sont estimées d'après notre grille et seront confirmées après un court brief avec l'équipe TamTam. À la fin du contrat d'essai, la suite se décide ensemble selon les résultats.</p>
   </div>
  </div>
 </section>
@@ -385,7 +385,6 @@ let tot=0,one=0;
 const body=rows.map(r=>{const t=r.u?r.u*r.q:null;if(t){tot+=t;if(r.t==='Ponctuel')one+=t}
  return `<tr><td>${r.p}<small>${r.d}</small></td><td>${r.t}</td><td class="n">${r.u?f(r.u)+(r.qs?' '+r.qs:''):'Sur devis'}</td><td class="n">${t?f(t):'—'}</td></tr>`}).join('');
 document.getElementById('qrows').innerHTML=body+`<tr class="tot"><td>Total 3 mois</td><td></td><td></td><td class="n">${f(tot)}</td></tr>`;
-document.getElementById('start').textContent=`50 % du premier mois et 50 % des prestations de démarrage, soit ${f((one+9000)/2)}.`;
 }
 </script>
 </body>
